@@ -18,18 +18,18 @@ materials characterization.
 
 ## Education
 
-- **M.Tech – Materials Science and Technology**
-  National Institute of Technology, Warangal (2026–2028)
+- **M.Tech - Materials Science and Technology**
+  National Institute of Technology, Warangal (2026-2028)
 
-- **M.Sc – Physics**
-  Ramakrishna Mission Vivekananda Centenary College, Rahara (2022–2024)
+- **M.Sc - Physics**
+  Ramakrishna Mission Vivekananda Centenary College, Rahara (2022-2024)
 
-- **B.Sc (Hons.) – Physics**
-  Amity University Kolkata (2019–2022)
+- **B.Sc (Hons.) - Physics**
+  Amity University Kolkata (2019-2022)
 
 ## Academic Projects
 
-- Electronic Properties of Ag-Doped Nb₂O₅
+- Electronic Properties of Ag Doped Nb₂O₅
 - Electronic Structure of Plasmonic Nanomaterials
 - Quantum Confinement of a Hydrogen Atom in a Spherical Cavity
 
